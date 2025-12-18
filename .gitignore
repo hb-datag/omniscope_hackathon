@@ -1,0 +1,22 @@
+# venv / python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.dist/
+.build/
+
+# notebooks
+.ipynb_checkpoints/
+
+# data & artifacts
+data/
+train_data/
+logs/
+*.pth
+*.pt
+*.ckpt
+
+# OS / editor
+.DS_Store
+.vscode/
